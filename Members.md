@@ -1,3 +1,3 @@
-Use this page to list research interests, affiliation, etc.
+Use this page to list research interests, current projects, affiliation, etc.
 
-* Laurence Datrier - kilonovae, cosmology, GW detector calibration and characterisation
+* Laurence Datrier - kilonovae, GW cosmology, GW detector calibration and characterisation
