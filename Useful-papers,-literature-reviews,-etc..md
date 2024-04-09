@@ -2,6 +2,8 @@ Use this page to add links to useful papers.
 
 # **Multi-Messenger Astronomy (General)**
 
+* [Multi-messenger Astrophysics (2019) - Mészáros et al.](https://www.nature.com/articles/s42254-019-0101-z) _A useful primer on MMA_
+
 # **Machine Learning**
 
 # **Kilonovae**
