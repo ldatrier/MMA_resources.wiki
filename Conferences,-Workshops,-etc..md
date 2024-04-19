@@ -1,8 +1,9 @@
 # Upcoming
 
 
-* **BritGrav 2024**, 16-17 April 2024, Queen Mary University of London, UK [https://sites.google.com/view/britgrav24/home](https://sites.google.com/view/britgrav24/home) _Registration now closed, but can still apply in case spaces become available_
+* **Second Cosmic Explorer Symposium**, 23-25 April 2024, Zoom meeting [https://indico.mit.edu/event/1010/](https://indico.mit.edu/event/1010/) _Free registration_
 
+* **AIslands 2024**, 23-25 April 2024, Brodick, Isle of Arran, UK [https://www.gla.ac.uk/events/conferences/aislands-arran24/](https://www.gla.ac.uk/events/conferences/aislands-arran24/)
 
 * **GWPAW 2024**, 28-31 May 2024, Birmingham, UK [https://www.gwpaw2024.space/](https://www.gwpaw2024.space/) _Registration deadline 21st April (early), 30th April (late), abstract deadline now passed_
 
@@ -12,3 +13,5 @@
 
 
 # Past
+
+* **BritGrav 2024**, 16-17 April 2024, Queen Mary University of London, UK [https://sites.google.com/view/britgrav24/home](https://sites.google.com/view/britgrav24/home) _Registration now closed, but can still apply in case spaces become available_
